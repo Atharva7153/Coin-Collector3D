@@ -1,0 +1,6 @@
+﻿<Solution>
+  <Project Path="CodeMonkeyFreeEditor.csproj" />
+  <Project Path="Assembly-CSharp.csproj" />
+  <Project Path="Unity.InputSystem.RebindingUI.csproj" />
+  <Project Path="CodeMonkeyFree.csproj" />
+</Solution>
